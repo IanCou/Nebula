@@ -17,3 +17,8 @@ front_end/desktop/dist/
 
 # Local smoke-test sandbox
 demo_repo/
+
+# Local tooling and scratch work
+.claude/
+scratch/
+progress.md
